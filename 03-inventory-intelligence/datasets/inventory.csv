@@ -1,0 +1,3 @@
+plant,sku,on_hand,reserved,safety_stock,unreserved_demand
+Plant A,SKU-001,1000,400,200,600
+Plant B,SKU-001,800,100,100,500

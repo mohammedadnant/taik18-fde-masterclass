@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+__pycache__/
+node_modules/
